@@ -1,0 +1,35 @@
+{
+  "name": "reto-testing-demoqa",
+  "version": "1.0.0",
+  "description": "Automatización CLOUD - Testing con Playwright e IA",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:debug": "playwright test --debug",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report",
+    "test:single": "playwright test --grep",
+    "test:serial": "playwright test --workers=1",
+    "test:chrome": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "run-tests": "bash run-tests.sh",
+    "run-tests:win": "run-tests.bat",
+    "auto-repair": "node auto-repair.js",
+    "install:browsers": "playwright install"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "automation",
+    "demoqa"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.10.0",
+    "axios": "^1.6.2"
+  }
+}
